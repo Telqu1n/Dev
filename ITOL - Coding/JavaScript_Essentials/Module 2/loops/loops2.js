@@ -11,4 +11,4 @@ for (let i = 0; i < tennis.length; i++){
     text = text +tennis[i] + "<br>";
 }
 
-document.getElementById("tennis-list").innerHTML = text;
+document.getElementById("book-list").innerHTML = text;
