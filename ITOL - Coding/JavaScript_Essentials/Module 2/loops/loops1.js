@@ -8,7 +8,7 @@ const library = [
 
 let text = "";
 
-for (let i = 0; i < library.length; i++) {
+for (let i = 0; i < library.length; i++){
     text = text + library[i] + "<br>";
 }
 // This is the correct way to do print the variable as it uses the least amoutn of code
