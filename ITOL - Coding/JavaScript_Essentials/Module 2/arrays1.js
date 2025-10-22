@@ -1,0 +1,1 @@
+let products = ["shoes", "shirts","trousers", "jewllery", "socks" ];
